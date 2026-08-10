@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Namma FinServ | Financial Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f8fc;
+    color:#222;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00d4ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00d4ff;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.hero-text button{
+    background:#00d4ff;
+    color:#0f172a;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.hero-text button:hover{
+    background:white;
+}
+
+.hero-image{
+    width:40%;
+}
+
+.hero-image img{
+    width:100%;
+}
+
+section{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:50px;
+    color:#0f172a;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#1e3a8a;
+}
+
+.card p{
+    color:#555;
+    line-height:1.7;
+}
+
+.stats{
+    background:#1e3a8a;
+    color:white;
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    flex-wrap:wrap;
+}
+
+.stat{
+    margin:25px;
+}
+
+.stat h2{
+    font-size:40px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    max-width:600px;
+    padding:15px;
+    margin:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.contact button{
+    background:#1e3a8a;
+    color:white;
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text,
+.hero-image{
+width:100%;
+}
+
+.hero-image{
+margin-top:40px;
+}
+
+nav{
+display:none;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Namma FinServ
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Loans</a>
+<a href="#">Insurance</a>
+<a href="#">Investments</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h1>Smart Financial Solutions for Everyone</h1>
+
+<p>
+Helping individuals and businesses achieve financial success through loans,
+insurance, investments, wealth management, and digital financial services.
+</p>
+
+<button>Get Started</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900" alt="Finance">
+
+</div>
+
+</div>
+
+<section>
+
+<h2 class="title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Personal Loans</h3>
+<p>
+Fast approval with competitive interest rates and flexible repayment options.
+</p>
+</div>
+
+<div class="card">
+<h3>Business Finance</h3>
+<p>
+Funding solutions to grow startups, SMEs, and enterprises.
+</p>
+</div>
+
+<div class="card">
+<h3>Insurance</h3>
+<p>
+Health, Life, Vehicle and Property insurance from trusted partners.
+</p>
+</div>
+
+<div class="card">
+<h3>Investment Planning</h3>
+<p>
+Mutual Funds, SIPs, Retirement Planning and Wealth Management.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10K+</h2>
+<p>Happy Customers</p>
+</div>
+
+<div class="stat">
+<h2>₹500Cr+</h2>
+<p>Loans Processed</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Financial Partners</p>
+</div>
+
+<div class="stat">
+<h2>24x7</h2>
+<p>Customer Support</p>
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<br>
+
+<input type="email" placeholder="Email Address">
+
+<br>
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<br>
+
+<button>Submit</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2026 Namma FinServ. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
